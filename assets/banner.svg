@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="AngAinOne">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1a0c0e"/>
+      <stop offset=".45" stop-color="#0d0d10"/>
+      <stop offset="1" stop-color="#0d0d10"/>
+    </linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e5484d"/>
+      <stop offset=".42" stop-color="#e5484d"/>
+      <stop offset=".5" stop-color="#cfd3da"/>
+      <stop offset="1" stop-color="#cfd3da"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="20" fill="url(#bg)"/>
+  <!-- temps d'image : haché à gauche, régulier à droite -->
+  <polyline fill="none" stroke="url(#fade)" stroke-width="3" stroke-linejoin="round" opacity=".9"
+    points="0,232 18,214 30,250 44,206 58,238 70,198 84,262 96,216 110,230 124,196 138,258 150,220 164,236 178,204 192,266 204,218 218,232 232,200 246,254 258,222 272,240 286,208 300,262 312,226 326,236 340,212 354,250 366,224 380,234 394,216 408,244 420,226 434,232 448,222 462,236 476,227 490,231 504,226 520,229 540,227 560,228 600,227 700,228 800,227 900,228 1000,227 1100,228 1200,227"/>
+  <line x1="505" y1="40" x2="505" y2="280" stroke="#e5484d" stroke-width="2" opacity=".55"/>
+  <text x="600" y="128" text-anchor="middle" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="84" font-weight="800" fill="#f4f5f7">Ang<tspan fill="#e5484d">A</tspan>inOne</text>
+  <text x="600" y="172" text-anchor="middle" font-family="Consolas, 'Geist Mono', monospace" font-size="22" fill="#9aa0aa">Windows 11 · gaming · anga.tv</text>
+</svg>
